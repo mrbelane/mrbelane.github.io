@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Masoud Mokhtari — Software Engineer</title>
-<meta name="description" content="Masoud Mokhtari — software engineer building web applications with JavaScript, TypeScript, Node.js, Python, PHP and Symfony." />
-<meta property="og:title" content="Masoud Mokhtari — Software Engineer" />
-<meta property="og:description" content="Software engineer building web applications with JavaScript, TypeScript, Node.js, Python, PHP and Symfony." />
+<title>Masoud Mokhtari — Backend Developer</title>
+<meta name="description" content="Masoud Mokhtari — backend developer working with JavaScript, TypeScript, Node.js, Python, PHP and Symfony." />
+<meta property="og:title" content="Masoud Mokhtari — Backend Developer" />
+<meta property="og:description" content="Backend developer working with JavaScript, TypeScript, Node.js, Python, PHP and Symfony." />
 <meta property="og:type" content="website" />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230a0d12'/%3E%3Ctext x='50' y='68' font-family='monospace' font-size='52' font-weight='700' fill='%234fd1c5' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -58,9 +58,7 @@
     padding: 0 24px;
   }
 
-  header {
-    padding: 88px 0 32px;
-  }
+  header { padding: 88px 0 32px; }
 
   .eyebrow {
     font-family: "JetBrains Mono", monospace;
@@ -176,25 +174,21 @@
     text-transform: uppercase;
     letter-spacing: 0.1em;
     color: var(--muted);
-    margin: 0 0 16px;
+    margin: 0 0 14px;
   }
 
-  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
-
-  .chip {
-    font-size: 13px;
-    padding: 5px 12px;
-    border-radius: 999px;
-    background: rgba(79, 209, 197, 0.08);
-    border: 1px solid rgba(79, 209, 197, 0.22);
-    color: #c9f2ee;
-    white-space: nowrap;
+  .plain {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
   }
 
-  .chip.alt {
-    background: rgba(124, 156, 255, 0.08);
-    border-color: rgba(124, 156, 255, 0.22);
-    color: #d6e0ff;
+  .plain li {
+    font-size: 0.95rem;
+    color: #cbd5e1;
   }
 
   .projects {
@@ -234,12 +228,7 @@
     font-family: "JetBrains Mono", monospace;
     font-size: 11.5px;
     color: var(--muted);
-    display: flex;
-    align-items: center;
-    gap: 7px;
   }
-
-  .dot { width: 7px; height: 7px; border-radius: 50%; display: inline-block; }
 
   footer {
     padding: 48px 0 56px;
@@ -254,6 +243,7 @@
     font-size: 13.5px;
   }
 
+  footer .links { display: flex; gap: 16px; flex-wrap: wrap; }
   footer a { color: var(--muted); text-decoration: none; }
   footer a:hover { color: var(--accent); }
 
@@ -285,28 +275,28 @@
 
 <div class="wrap">
   <header>
-    <p class="eyebrow fade d1">Software Engineer</p>
+    <p class="eyebrow fade d1">Backend Developer</p>
     <h1 class="fade d1">Masoud <span class="grad">Mokhtari</span></h1>
-    <p class="lede fade d2">I build <strong>web applications</strong> from front end to back end — and I enjoy making them fast, simple and reliable.</p>
+    <p class="lede fade d2">I'm a <strong>backend developer</strong>.</p>
     <div class="actions fade d2">
       <a class="btn primary" href="https://github.com/mrbelane" target="_blank" rel="noopener">
         <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
         GitHub
       </a>
+      <a class="btn" href="https://t.me/MBelane" target="_blank" rel="noopener">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 19 19.1c-.2 1-.8 1.2-1.6.8l-4.5-3.3-2.2 2.1c-.2.2-.4.4-.9.4l.3-4.6 8.4-7.6c.4-.3-.1-.5-.6-.2L7.6 12.3l-4.4-1.4c-1-.3-1-1 .2-1.4l17.1-6.6c.8-.3 1.5.2 1.4 1.4Z"/></svg>
+        Telegram
+      </a>
       <a class="btn" href="mailto:masoudmokhtari3232@gmail.com">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg>
         Email
-      </a>
-      <a class="btn" href="https://github.com/mrbelane?tab=repositories" target="_blank" rel="noopener">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 5h7a2 2 0 0 1 2 2v12a1.6 1.6 0 0 0-1.6-1.6H4Z"/><path d="M20 5h-7a2 2 0 0 0-2 2v12a1.6 1.6 0 0 1 1.6-1.6H20Z"/></svg>
-        Repositories
       </a>
     </div>
   </header>
 
   <section class="about fade d3">
     <div class="section-head"><h2>About</h2><div class="line"></div></div>
-    <p>I'm Masoud, a software engineer from Mashhad, Iran. I like turning ideas into working products, learning new tools along the way, and writing code that other people can read.</p>
+    <p>I'm Masoud, a backend developer from Mashhad, Iran. I like building APIs and server-side applications that are simple, clean and reliable.</p>
   </section>
 
   <section class="fade d3">
@@ -314,37 +304,29 @@
     <div class="groups">
       <div class="group">
         <h3>Languages</h3>
-        <div class="chips">
-          <span class="chip">JavaScript</span>
-          <span class="chip">TypeScript</span>
-          <span class="chip">Python</span>
-          <span class="chip">PHP</span>
-        </div>
+        <ul class="plain">
+          <li>JavaScript</li>
+          <li>TypeScript</li>
+          <li>Python</li>
+          <li>PHP</li>
+        </ul>
       </div>
       <div class="group">
         <h3>Backend</h3>
-        <div class="chips">
-          <span class="chip alt">Node.js</span>
-          <span class="chip alt">Symfony</span>
-          <span class="chip alt">REST APIs</span>
-        </div>
-      </div>
-      <div class="group">
-        <h3>Frontend</h3>
-        <div class="chips">
-          <span class="chip">Vue.js</span>
-          <span class="chip">HTML</span>
-          <span class="chip">CSS</span>
-        </div>
+        <ul class="plain">
+          <li>Node.js</li>
+          <li>Symfony</li>
+          <li>REST APIs</li>
+          <li>MySQL</li>
+        </ul>
       </div>
       <div class="group">
         <h3>Tools</h3>
-        <div class="chips">
-          <span class="chip alt">Git</span>
-          <span class="chip alt">Docker</span>
-          <span class="chip alt">Linux</span>
-          <span class="chip alt">MySQL</span>
-        </div>
+        <ul class="plain">
+          <li>Git</li>
+          <li>Docker</li>
+          <li>Linux</li>
+        </ul>
       </div>
     </div>
   </section>
@@ -356,44 +338,48 @@
         <span class="name">University-System
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg>
         </span>
-        <span class="lang"><span class="dot" style="background:#f1e05a"></span>JavaScript</span>
+        <span class="lang">JavaScript</span>
       </a>
       <a class="proj" href="https://github.com/mrbelane/OnlineCaffeShop" target="_blank" rel="noopener">
         <span class="name">OnlineCaffeShop
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg>
         </span>
-        <span class="lang"><span class="dot" style="background:#41b883"></span>Vue</span>
+        <span class="lang">Vue</span>
       </a>
       <a class="proj" href="https://github.com/mrbelane/webRestaurant" target="_blank" rel="noopener">
         <span class="name">webRestaurant
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg>
         </span>
-        <span class="lang"><span class="dot" style="background:#e34c26"></span>HTML / CSS</span>
+        <span class="lang">HTML / CSS</span>
       </a>
       <a class="proj" href="https://github.com/mrbelane/contact_manager" target="_blank" rel="noopener">
         <span class="name">contact_manager
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg>
         </span>
-        <span class="lang"><span class="dot" style="background:#f1e05a"></span>JavaScript</span>
+        <span class="lang">JavaScript</span>
       </a>
       <a class="proj" href="https://github.com/mrbelane/honeypot" target="_blank" rel="noopener">
         <span class="name">honeypot
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg>
         </span>
-        <span class="lang"><span class="dot" style="background:#3572A5"></span>Python</span>
+        <span class="lang">Python</span>
       </a>
       <a class="proj" href="https://github.com/mrbelane/microprocessor" target="_blank" rel="noopener">
         <span class="name">microprocessor
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg>
         </span>
-        <span class="lang"><span class="dot" style="background:#555555"></span>C</span>
+        <span class="lang">C</span>
       </a>
     </div>
   </section>
 
   <footer>
     <span>© <span id="year">2026</span> Masoud Mokhtari</span>
-    <span><a href="https://github.com/mrbelane" target="_blank" rel="noopener">github.com/mrbelane</a></span>
+    <span class="links">
+      <a href="https://github.com/mrbelane" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://t.me/MBelane" target="_blank" rel="noopener">Telegram</a>
+      <a href="mailto:masoudmokhtari3232@gmail.com">Email</a>
+    </span>
   </footer>
 </div>
 
