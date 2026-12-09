@@ -1,21 +1,15 @@
 # mrbelane.github.io
 
-Personal website of **Masoud Mokhtari** — backend developer.
+### Hey, nice to see you here! 👋
 
-**Live:** https://mrbelane.github.io/
+Hi, I'm Masoud, a backend developer who enjoys building software and solving problems.
 
-## About
+Here are some of the technologies I work with:
 
-I'm a backend developer. I build APIs and server-side applications that are simple, clean and reliable.
+- JavaScript & TypeScript
+- Node.js & NestJS
+- Python & Django
+- PHP & Symfony
+- SQL & Docker
 
-## Skills
-
-- **Languages:** JavaScript, TypeScript, Python, PHP
-- **Backend:** Node.js, Symfony, REST APIs, MySQL
-- **Tools:** Git, Docker, Linux
-
-## Contact
-
-- Telegram: [@MBelane](https://t.me/MBelane)
-- GitHub: [@mrbelane](https://github.com/mrbelane)
-- Email: [masoudmokhtari3232@gmail.com](mailto:masoudmokhtari3232@gmail.com)
+Always curious, always learning. 🚀
